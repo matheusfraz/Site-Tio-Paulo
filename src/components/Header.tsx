@@ -10,7 +10,6 @@ const LINKS = [
   { href: '#diferenciais', label: 'Diferenciais' },
   { href: '#como-funciona', label: 'Como funciona' },
   { href: '#orcamento', label: 'Orçamento' },
-  { href: '#duvidas', label: 'Dúvidas' },
 ];
 
 export function Header() {

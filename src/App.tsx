@@ -6,7 +6,6 @@ import { ColorLab } from './components/ColorLab';
 import { Features } from './components/Features';
 import { Process } from './components/Process';
 import { QuoteBuilder } from './components/QuoteBuilder';
-import { FaqSection } from './components/FaqSection';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { WhatsAppFab } from './components/WhatsAppFab';
@@ -25,7 +24,6 @@ export default function App() {
         <Features />
         <Process />
         <QuoteBuilder />
-        <FaqSection />
         <Contact />
       </main>
       <Footer />

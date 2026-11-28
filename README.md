@@ -12,7 +12,7 @@ npm run build    # gera a pasta dist/ para publicar
 
 ## Onde editar
 
-- **`src/data.ts`** — telefone, região, serviços, diferenciais, passos, FAQ e lista do orçamento rápido. Quase todo o texto do site está aqui.
+- **`src/data.ts`** — telefone, região, serviços, diferenciais, passos e lista do orçamento rápido. Quase todo o texto do site está aqui.
 - **`src/styles.css`** — cores (variáveis no `:root`), tipografia e layout.
 - **`src/components/`** — uma seção por arquivo.
 

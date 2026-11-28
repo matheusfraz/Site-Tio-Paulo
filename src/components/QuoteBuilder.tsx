@@ -69,7 +69,7 @@ export function QuoteBuilder() {
                 <input
                   value={neighborhood}
                   onChange={(e) => setNeighborhood(e.target.value)}
-                  placeholder="Ex.: Mooca, São Paulo"
+                  placeholder="Ex.: Centro, Jundiaí"
                 />
               </label>
               <label className="field field--full">

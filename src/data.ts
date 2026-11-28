@@ -18,7 +18,7 @@ export const CONTACT = {
   name: 'Paulo Spinace',
   phoneDisplay: '(11) 99692-6756',
   phoneE164: '5511996926756',
-  region: 'São Paulo e região',
+  region: 'Jundiaí e região',
 };
 
 export function whatsappLink(message = 'Olá, Paulo! Vi seu site e gostaria de fazer um orçamento.'): string {
@@ -146,34 +146,6 @@ export const QUICK_JOBS: string[] = [
   'Trocar fechadura',
   'Consertar torneira / vazamento',
   'Outro reparo',
-];
-
-export interface Faq {
-  q: string;
-  a: string;
-}
-
-export const FAQS: Faq[] = [
-  {
-    q: 'Como funciona o orçamento?',
-    a: 'Você me chama no WhatsApp, explica o serviço e, se possível, envia fotos. Para serviços simples consigo passar o valor na hora; para os maiores, combino uma visita para avaliar. O orçamento é sem compromisso.',
-  },
-  {
-    q: 'Quais regiões você atende?',
-    a: 'Atendo São Paulo e região. Me chame no WhatsApp informando o seu bairro que confirmo a disponibilidade.',
-  },
-  {
-    q: 'Preciso comprar o material?',
-    a: 'Como preferir. Posso passar a lista exata do que comprar ou já levar o material, com o valor incluído no orçamento.',
-  },
-  {
-    q: 'Você faz serviços pequenos?',
-    a: 'Sim! Trocar uma tomada, instalar um suporte de TV, pendurar quadros… Nenhum serviço é pequeno demais. Dá até para juntar vários num mesmo dia.',
-  },
-  {
-    q: 'Como fica a limpeza depois do serviço?',
-    a: 'Móveis e pisos são protegidos durante o trabalho e o ambiente é limpo ao final. A ideia é você só aproveitar o resultado.',
-  },
 ];
 
 export const STATS = [
