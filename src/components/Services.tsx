@@ -1,4 +1,4 @@
-import { Check, ArrowUpRight } from 'lucide-react';
+import { Check, ArrowUpRight, ArrowRight } from 'lucide-react';
 import { SERVICES, whatsappLink } from '../data';
 import { SectionHeading } from './SectionHeading';
 
@@ -53,6 +53,9 @@ export function Services() {
             );
           })}
         </div>
+        <p className="services-hint" aria-hidden="true">
+          Deslize para ver mais <ArrowRight size={14} />
+        </p>
       </div>
     </section>
   );
