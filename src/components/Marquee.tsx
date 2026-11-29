@@ -4,7 +4,6 @@ const ITEMS = [
   'Fachadas',
   'Tomadas e interruptores',
   'Massa corrida',
-  'Ventilador de teto',
   'Luminárias',
   'Montagem de móveis',
   'Texturas',
